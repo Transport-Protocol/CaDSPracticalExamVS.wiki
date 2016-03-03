@@ -6,9 +6,9 @@ Enter folder _src_.
 Create folder _3rd_.  
 Enter folder _3rd_.  
 
-Download leJOS EV3 (For the initial Setup, 0.9.1 beta was used)
-Link: http://sourceforge.net/projects/ev3.lejos.p/files/ 
-Extract leJOS_EV3_X.X.X-YYYY.tar.gz as **leJOS** (used in the example scripts) to your _3rd_ directory
+Download leJOS EV3 (For the initial Setup, 0.9.1 beta was used):   
+Link: http://sourceforge.net/projects/ev3.lejos.p/files/   
+Extract leJOS_EV3_X.X.X-YYYY.tar.gz as **leJOS**  (Important: Change the name to leJOS)
 
 Go back to folder _src_.  
 Create folder _git_.  
