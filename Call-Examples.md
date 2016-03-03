@@ -12,5 +12,5 @@ java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
 ## Call consumer
 ```bash
 java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar 
-      org.cads.ev3.rmi.CaDSRMIConsumer -h localhost -p 8888 -ID console-I -S true
+      org.cads.ev3.rmi.CaDSRMIConsumer -h localhost -p 8888 -ID console-I 
 ```
