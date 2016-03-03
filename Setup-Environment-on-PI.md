@@ -13,6 +13,8 @@ Extract leJOS_EV3_X.X.X-YYYY.tar.gz as **leJOS** (used in the example scripts) t
 Go back to folder _src_.  
 Create folder _git_.  
 Enter folder _git_.  
+Clone repository:  
+git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS  
 
 ##Login 
 Use the information got on EMIL.  
