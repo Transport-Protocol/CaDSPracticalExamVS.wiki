@@ -1,5 +1,5 @@
 #Setup on Development System 
-Create new folder _VS_.\\
+Create new folder _VS_.//
 Enter folder _VS_.
 Create new folder _src_.
 Enter folder _src_.
