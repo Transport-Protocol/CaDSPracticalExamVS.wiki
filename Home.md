@@ -7,6 +7,6 @@ Every student is invited to provide input for next generation!
 <br /> 
 
 ##Information
-[[Setup Environment]] 
+[[Setup Environment on PI]] 
 
 [[Call Examples]]
