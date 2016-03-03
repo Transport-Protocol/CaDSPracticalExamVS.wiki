@@ -20,11 +20,20 @@ git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS
 
 [[Call Examples]]
 
-##Login 
-Use the information got on EMIL.  
-Create a new folder _src_ on the pi.  
-Step into folder _src_.  
+## Initial Setup transfer on Raspberry and PI
+Note: Use the information got on EMIL for login.  
 
-##Download and extract leJOS
+use scp -R to transfer the vs folder to the pi home folder on the pi.  
+_scp -r VS pi@172.16.1.{n}:_   
+
+Login to pi.   
+_ssh -XY pi@172.16.1.61_   
+
+Copy lib to lego brick   
+scp VS/src/git/CaDSPracticalExamVS/lib/CaDSRMIProvider.jar root@10.0.1.1:../lejos/programs/
+
+Run name service on pi.
+
+##
 Create folder _3rd_.  
 Step into folder _3rd_.  
