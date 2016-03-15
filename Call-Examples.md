@@ -11,7 +11,8 @@ java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
 ```
 On Mindstorm in /home/lejos/programs     
 ```bash
-jrun -cp CaDSRMIProvider.jar org.cads.ev3.rmi.CaDSRMIProvider -h 10.0.1.11 -p 8888 -ID mind-I
+jrun -cp CaDSRMIProvider.jar org.cads.ev3.rmi.CaDSRMIProvider     
+  -h <PI-IP> -p 8888 -ID mind-I
 ```
 ## Call consumer
 ```bash
