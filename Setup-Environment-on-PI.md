@@ -24,7 +24,7 @@ cd CaDSPracticalExamVS/
 ## Initial Setup transfer on Raspberry and PI
 Note: Use the information got on EMIL for login.  
 
-use scp -R to transfer the vs folder to the pi home folder on the pi.  
+If there is no route to Internet use scp -R to transfer the VS folder to the pi home folder.  
 _scp -r VS pi@172.16.1.{n}:_   
 
 Login to pi.   
