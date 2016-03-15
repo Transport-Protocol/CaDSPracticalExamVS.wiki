@@ -9,6 +9,10 @@ java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
 java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
       org.cads.ev3.rmi.CaDSRMIProvider -h localhost -p 8888 -ID console-I -S true
 ```
+On Mindstorm in /home/lejos/programs     
+```bash
+jrun -cp CaDSRMIProvider.jar org.cads.ev3.rmi.CaDSRMIProvider -h 10.0.1.11 -p 8888 -ID mind-I
+```
 ## Call consumer
 ```bash
 java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar 
