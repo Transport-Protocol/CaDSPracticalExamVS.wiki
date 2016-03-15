@@ -15,6 +15,7 @@ Create folder _git_.
 Enter folder _git_.  
 Clone repository:  
 git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS  
+cd CaDSPracticalExamVS/   
 
 ## Start Simulation Env. 
 
