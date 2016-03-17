@@ -1,21 +1,16 @@
-
 ## Call nameservice
 ```bash
-java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
-      org.cads.ev3.rmi.CaDSNameServer
+java -cp lib/CaDSRMIProvider.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.CaDSNameServer
 ```
 ## Call provider
 ```bash
-java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar
-      org.cads.ev3.rmi.CaDSRMIProvider -h localhost -p 8888 -ID console-I -S true
+java -cp lib/CaDSRMIProvider.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.CaDSRMIProvider -h localhost -p 8888 -ID console-I -S true
 ```
 On Mindstorm in /home/lejos/programs     
 ```bash
-jrun -cp CaDSRMIProvider.jar org.cads.ev3.rmi.CaDSRMIProvider     
-  -h <PI-IP> -p 8888 -ID mind-I
+jrun -cp CaDSRMIProvider.jar org.cads.ev3.rmi.CaDSRMIProvider -h <PI-IP> -p 8888 -ID mind-I
 ```
 ## Call consumer
 ```bash
-java -cp lib/CaDSRMIProvider.jar:../../3rd//leJOS/lib/ev3/ev3classes.jar 
-      org.cads.ev3.rmi.CaDSRMIConsumer -h localhost -p 8888 -ID console-I 
+java -cp lib/CaDSRMIProvider.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.CaDSRMIConsumer -h localhost -p 8888 -ID console-I 
 ```
