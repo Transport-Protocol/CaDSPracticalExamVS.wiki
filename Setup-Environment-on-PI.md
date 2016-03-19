@@ -1,3 +1,13 @@
+## Directory Tree after Setup
+```
+VS
+└── src
+    ├── 3rd
+    │   └── leJOS (http://sourceforge.net/projects/ev3.lejos.p/files/)
+    └── git
+        └── CaDSPracticalExamVS (git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS)
+```
+
 ## Setup on Development System 
 ```bash
 mkdir -p VS/src/3rd
