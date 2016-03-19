@@ -4,8 +4,16 @@ VS
 └── src
     ├── 3rd
     │   └── leJOS (http://sourceforge.net/projects/ev3.lejos.p/files/)
+    │       ├── bin
+    │       ├── docs
+    │       │   └── …
+    │       └── lib
+    │           └── …
     └── git
         └── CaDSPracticalExamVS (git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS)
+            ├── lib
+            └── src
+                └── …
 ```
 
 ## Setup on Development System 
