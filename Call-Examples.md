@@ -1,3 +1,6 @@
+This examples represent the complete solution for the exam 1 and 2.
+If you look for implementation hints look on the JUNIT tests. 
+
 ## Call nameservice
 ```bash
 java -cp lib/CaDSRMIProvider.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.CaDSNameServer
