@@ -47,7 +47,7 @@ If there is no route to Internet use scp -R to transfer the VS folder to the pi 
 `scp -r VS pi@172.16.1.{n}:`
 
 Login to pi.   
-`ssh -XY pi@172.16.1.61`
+`ssh -XY pi@172.16.1.{n}`
 
 Copy lib to lego brick   
 `scp VS/src/git/CaDSPracticalExamVS/lib/CaDSRMIProvider.jar root@10.0.1.1:../lejos/programs/`
