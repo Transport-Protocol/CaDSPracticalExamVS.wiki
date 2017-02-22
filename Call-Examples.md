@@ -11,7 +11,7 @@ java -cp lib/CaDSBase.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rm
 ## Call provider
 On PI or your own system
 ```bash
-java -cp lib/CaDSRMIProvider.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.CaDSRMIProvider -h localhost -p 8888 -ID console-I -S true
+java -cp lib/CaDSBase.jar org.cads.ev3.rmi.provider.CaDSRMIProvider -h <NameServer-IP> -S true -p 8888 -ID mind-I
 ```
 On Mindstorm in /home/lejos/programs     
 ```bash
