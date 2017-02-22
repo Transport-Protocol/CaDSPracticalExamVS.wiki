@@ -16,7 +16,7 @@ VS
                 └── …
 ```
 
-## Setup on Development System 
+## Setup on Development System
 ```bash
 mkdir -p VS/src/3rd
 cd VS/src/3rd
@@ -36,7 +36,7 @@ git clone https://github.com/Transport-Protocol/CaDSPracticalExamVS
 cd CaDSPracticalExamVS/   
 ```
 
-## Start Simulation Env. 
+## Start Simulation Env.
 
 [[Call Examples]]
 
@@ -50,15 +50,6 @@ Login to pi.
 `ssh -XY pi@172.16.1.{n}`
 
 Copy lib to lego brick   
-`scp VS/src/git/CaDSPracticalExamVS/lib/CaDSRMIProvider.jar root@10.0.1.1:../lejos/programs/`
-
-
-Run name service on pi.
-
-##
-```bash
-mkdir -p 3rd
-cp 3rd
-```
+`scp VS/src/git/CaDSPracticalExamVS/lib/CaDSBase.jar root@10.0.1.1:../lejos/programs/`
 
 [[Call Examples]]
