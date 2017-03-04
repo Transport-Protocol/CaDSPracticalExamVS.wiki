@@ -2,7 +2,6 @@ This examples represent the complete solution for the exam 1 and 2.
 If you look for implementation hints look on the JUNIT tests.
 
 + On PI or your own system works only if the folders are organized as described in [[Setup Environment on PI]].
-+ The control menu of the mindstorm could be turned off with:
 
 ## Call nameservice
 On PI or your own system
@@ -10,7 +9,7 @@ On PI or your own system
 java -cp lib/CaDSBase.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.nameServer.CaDSNameServer
 ```
 
-## Call proxy to connect robot with your PC
+## Call proxy server on pi to connect robot with your PC
 On PI or your own system
 ```bash
 java -cp lib/CaDSBase.jar:../../3rd/leJOS/lib/ev3/ev3classes.jar org.cads.ev3.rmi.proxy.CaDSProxyServer -p 15000
