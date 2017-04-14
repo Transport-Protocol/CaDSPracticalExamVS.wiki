@@ -17,7 +17,7 @@ Every student is invited to provide input for next generation!
 Check out the junit examples for more information.
 
 
-###Robot HAL
+### Robot HAL
 For your solution you have to use the "CaDSEV3RobotHAL". It provides a basic interface for your control inputs. You could choose between "REAL" and "SIMULATION" by using the "CaDSEV3RobotType" enum.
 First you have to create the singleton instance by calling:
 ```
@@ -32,7 +32,7 @@ Through the listener objects you receive robot status messages and you get feedb
 CaDSEV3RobotHAL.getInstance();
 ```
 
-## #GUI
+### GUI
 To start the GUI create a GUI instance by using the following constructor:
 ```
 CaDSRobotGUISwing(ICaDSRMIConsumer consumer, IIDLCaDSEV3RMIMoveGripper gripper, IIDLCaDSEV3RMIMoveVertical vertical, IIDLCaDSEV3RMIMoveHorizontal horizontal, IIDLCaDSEV3RMIUltraSonic ultraSonic)
