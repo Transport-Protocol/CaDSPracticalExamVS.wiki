@@ -17,10 +17,10 @@ Every student is invited to provide input for next generation!
 Check out the junit examples for more information.
 
 ###Robot HAL
-For your solution you have to use the "CaDSEV3RobotStudentImplementation". It provides a basic interface for your control inputs. You could choose between "REAL" and "SIMULATION" by using the "CaDSEV3RobotType" enum.
+For your solution you have to use the "CaDSEV3RobotHAL". It provides a basic interface for your control inputs. You could choose between "REAL" and "SIMULATION" by using the "CaDSEV3RobotType" enum.
 First you have to create the singleton instance by calling:
 ```
-CaDSEV3RobotStudentImplementation.createInstance(type, statusListener, feedbackListener);
+CaDSEV3RobotHAL.createInstance(type, statusListener, feedbackListener);
 ```
 + type is the CaDSEV3RobotType enum
 + statusListener is your implementation of the interface ICaDSEV3RobotStatusListener.
@@ -28,7 +28,7 @@ CaDSEV3RobotStudentImplementation.createInstance(type, statusListener, feedbackL
 
 Through the listener objects you receive robot status messages and you get feedback for your calls. Notice, you could only create one instance, after that you get the same instance, with the settings that were provided at the first time, at any other time. Get the instance by calling:
 ```
-CaDSEV3RobotStudentImplementation.getInstance();
+CaDSEV3RobotHAL.getInstance();
 ```
 
 ###GUI
