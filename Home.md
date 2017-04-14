@@ -1,20 +1,21 @@
-#CaDS Practical Exam VS
+# CaDS Practical Exam VS
 
 Every student is invited to provide input for next generation!
 
-##Background
+## Background
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3NV5I-LEZrA/0.jpg)](https://youtu.be/3NV5I-LEZrA)
 <br />
 
-##Information
+## Information
 [[Setup Environment on PI]]
 
 [[Call Examples]]
 
 [Javadoc](https://rawgit.com/Transport-Protocol/CaDSPracticalExamVS/master/doc/)
 
-##Get Started
+## Get Started
 Check out the junit examples for more information.
+
 
 ###Robot HAL
 For your solution you have to use the "CaDSEV3RobotHAL". It provides a basic interface for your control inputs. You could choose between "REAL" and "SIMULATION" by using the "CaDSEV3RobotType" enum.
@@ -31,7 +32,7 @@ Through the listener objects you receive robot status messages and you get feedb
 CaDSEV3RobotHAL.getInstance();
 ```
 
-###GUI
+## #GUI
 To start the GUI create a GUI instance by using the following constructor:
 ```
 CaDSRobotGUISwing(ICaDSRMIConsumer consumer, IIDLCaDSEV3RMIMoveGripper gripper, IIDLCaDSEV3RMIMoveVertical vertical, IIDLCaDSEV3RMIMoveHorizontal horizontal, IIDLCaDSEV3RMIUltraSonic ultraSonic)
@@ -46,7 +47,7 @@ refreshRate has to be provided in ms and has to be higher then 99 ms. If you wan
 gui.stopGUIRefresh();
 ```
 
-##Display
+## Display
 If you want that the display of the brick shows only the information that the system itself provides, follow the following steps:
 + use the buttons on the mindstorm to ***navigate(left and right button)*** to the menu entry "system" and press ***enter(dark grey button in the middle)***.
 + now find the menu entry "suspend display" and press enter. Now the display should be clear if no other program is running on the mindstorm. If a program is running, you should see the current status values of the system.
