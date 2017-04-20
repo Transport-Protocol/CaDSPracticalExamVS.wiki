@@ -47,6 +47,9 @@ refreshRate has to be provided in ms and has to be higher then 99 ms. If you wan
 gui.stopGUIRefresh();
 ```
 
+## IDL Parser
+There is now a little IDL parser example. The proposed parser design works with plain texts which are used with String.format(format, args); to replace replacement characters with specific Strings. Follow the 4 examples in your ide.
+
 ## Display
 If you want that the display of the brick shows only the information that the system itself provides, follow the following steps:
 + use the buttons on the mindstorm to ***navigate(left and right button)*** to the menu entry "system" and press ***enter(dark grey button in the middle)***.
