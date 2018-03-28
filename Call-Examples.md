@@ -1,5 +1,5 @@
 This examples represent the complete solution for the exam 1 and 2.
-If you look for implementation hints look on the JUNIT tests.
+If you look for implementation hints look on the JUNIT tests. (Please keep in mind that your path for the call is in the /CaDSPracticalExamVS folder)
 
 + On PI or your own system works only if the folders are organized as described in [[Setup Environment on PI]].
 
