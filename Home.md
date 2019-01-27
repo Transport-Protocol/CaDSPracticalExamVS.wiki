@@ -1,57 +1,69 @@
-# CaDS Practical Exam VS
+# CaDS Practical Exam VS Version 2.0
 
-Every student is invited to provide input for next generation!
+Every student is invited to provide input for the next generation!
 
-## Background
+## Possible Solution Demonstration
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3NV5I-LEZrA/0.jpg)](https://youtu.be/3NV5I-LEZrA)
 <br />
 
-## Information
-[[Setup Environment on PI]]
+### How To Start the RMI_Examples.
 
-[[Call Examples]]
-
-[Javadoc](https://rawgit.com/Transport-Protocol/CaDSPracticalExamVS/master/doc/)
-
-## Get Started
-Check out the junit examples for more information.
-
-
-### Robot HAL
-For your solution you have to use the "CaDSEV3RobotHAL". It provides a basic interface for your control inputs. You could choose between "REAL" and "SIMULATION" by using the "CaDSEV3RobotType" enum.
-First you have to create the singleton instance by calling:
+Clone the repository and simply got to the **CaDS_RMI_Example** folder.
+Then start the following applications:
+1. Start the **NameServer** by:
 ```
-CaDSEV3RobotHAL.createInstance(type, statusListener, feedbackListener);
-```
-+ type is the CaDSEV3RobotType enum
-+ statusListener is your implementation of the interface ICaDSEV3RobotStatusListener.
-+ feedbackListener is your implementation of the interface ICaDSEV3RobotFeedBackListener.
-
-Through the listener objects you receive robot status messages and you get feedback for your calls. Notice, you could only create one instance, after that you get the same instance, with the settings that were provided at the first time, at any other time. Get the instance by calling:
-```
-CaDSEV3RobotHAL.getInstance();
+bash startNameServer.sh
 ```
 
-### GUI
-To start the GUI create a GUI instance by using the following constructor:
+2. Start the **Provider** (Robotic Arm Simulation) by:
 ```
-CaDSRobotGUISwing(ICaDSRMIConsumer consumer, IIDLCaDSEV3RMIMoveGripper gripper, IIDLCaDSEV3RMIMoveVertical vertical, IIDLCaDSEV3RMIMoveHorizontal horizontal, IIDLCaDSEV3RMIUltraSonic ultraSonic)
+bash startProvider.sh
 ```
-To start the GUI and the refresh Thread use the following command:
+
+3. Start the **Consumer** (Control GUI) by:
 ```
-gui = new CaDSRobotGUISwing(consumer, gripper, vertical, horizontal, ultraSonic);
+bash startConsumer.sh
+```
+
+
+## Get Started with the Control GUI and the Roboic Arm HAL
+For an initial impression of the api usage, check out the api examples in the **Robotic Arm API Examples** folder.
+
+### Robotic Arm HAL
+The Robotic Arm is abstracted by an interface called **ICaDSRoboticArm**.
+That interface is implemented by two different classes: **CaDSRoboticArmReal** and **CaDSRoboticArmSimulation**.
+Whereby the simulation and real version has to be used accordingly to the desired outcome.
+1. **Simulation**
+```
+ICaDSRoboticArm roboticArm = new CaDSRoboticArmSimulation();
+```
+2. **Real**
+```
+ICaDSRoboticArm roboticArm = new CaDSRoboticArmReal(roboticArmHostAddress, roboticArmHostPort);
+```
+
+
+### Control GUI
+In order to use the provided Control GUI two interfaces have to be implemented.
+1. **ICaDSRoboticArmControlGUIRefresh** via this interface the Control GUI is getting the correct percentages to display them.
+2. **ICaDSRoboticArmControlGUIOutput** via this interface the output of the control elements of the Control GUI are provided to the user.
+
+The control GUI (**CaDSRoboticArmControlGUI**) itself implements the interface **ICaDSRoboticArmControlGUIManipulator**.
+That interface can be used to manipulate the Control GUI. For example some more Robotic Arm Services can be added and also removed.
+
+```
+ICaDSRoboticArmControlGUIManipulator gui = new CaDSRoboticArmControlGUI(controlGUIRefresh, controlGUIOutput);
+```
+
+To start the refresh routine of the **CaDSRoboticArmControlGUI** use the following command:
+```
 gui.startGUIRefresh(refreshRate);
 ```
-refreshRate has to be provided in ms and has to be higher then 99 ms. If you want to stop the refresh call:
+refreshRate is provided in ms and has to be higher then 99 ms. If you want to stop the refresh routine call:
 ```
 gui.stopGUIRefresh();
 ```
 
 ## IDL Parser
-There is now a little IDL parser example. The proposed parser design works with plain texts which are used with String.format(format, args); to replace replacement characters with specific Strings. Follow the 4 examples in your ide.
-
-## Display
-If you want that the display of the brick shows only the information that the system itself provides, follow the following steps:
-+ use the buttons on the mindstorm to ***navigate(left and right button)*** to the menu entry "system" and press ***enter(dark grey button in the middle)***.
-+ now find the menu entry "suspend display" and press enter. Now the display should be clear if no other program is running on the mindstorm. If a program is running, you should see the current status values of the system.
-+ to return to menu press ***enter and down(button under enter) at the same time***. Now you should see the mindstorm menu again.
+The assignment you have to pass is asking for a code generator using an IDL parser.
+An IDL parser example is now provided and uses plain texts which are filled via String.format(format, args);.
