@@ -25,9 +25,10 @@ bash startProvider.sh
 bash startConsumer.sh
 ```
 
-
-## Get Started with the Control GUI and the Roboic Arm HAL
+## Get Started with the Control GUI and the Robotic Arm HAL
 For an initial impression of the api usage, check out the api examples in the **Robotic Arm API Examples** folder.
+In those examples a RoboticArmInterface and a ControlGui are used. Those Jars are provided in the folder CaDSPracticalExamVS⁩/⁨VSEclipseExampleProject/⁨resources⁩/libs.
+Further the JavaDoc is included for better understanding and can be found in CaDSPracticalExamVS⁩/⁨VSEclipseExampleProject/⁨resources⁩/javadoc.
 
 ### Robotic Arm HAL
 The Robotic Arm is abstracted by an interface called **ICaDSRoboticArm**.
