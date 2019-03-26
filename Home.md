@@ -17,7 +17,7 @@ bash startNameServer.sh
 
 2. Start the **Provider** (Robotic Arm Simulation) by:
 ```
-bash startProvider.sh
+bash startProviderWithSimulation.sh
 ```
 
 3. Start the **Consumer** (Control GUI) by:
