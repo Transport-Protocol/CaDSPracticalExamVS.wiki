@@ -58,7 +58,7 @@ The control GUI (**CaDSRoboticArmControlGUI**) itself implements the interface *
 That interface can be used to manipulate the Control GUI. For example some more Robotic Arm Services can be added and also removed.
 
 ```
-ICaDSRoboticArmControlGUIManipulator gui = new CaDSRoboticArmControlGUI(controlGUIRefresh, controlGUIOutput);
+ICaDSRoboticArmControlGUIManipulator gui = new CaDSRoboticArmControlGUI(controlGUIOutput, controlGUIRefresh);
 ```
 
 To start the refresh routine of the **CaDSRoboticArmControlGUI** use the following command:
