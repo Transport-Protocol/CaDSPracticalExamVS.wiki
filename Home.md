@@ -29,11 +29,11 @@ bash startConsumer.sh
 For an initial impression of the api usage, check out the api examples in the **Robotic Arm API Examples** folder.
 In those examples a RoboticArmInterface and a ControlGui are used.
 
-Those Jars are provided in the folder: *⁨VSEclipseExampleProject/⁨resources⁩/libs*
+Those Jars are provided in the folder: *⁨*VSEclipseExampleProject/⁨resources⁩/libs**
 
 
 Further the JavaDoc is included for better understanding and can be found at:
-*VSEclipseExampleProject/⁨resources⁩/javadoc*
+**VSEclipseExampleProject/⁨resources⁩/javadoc**
 
 ### Robotic Arm HAL
 The Robotic Arm is abstracted by an interface called **ICaDSRoboticArm**.
@@ -75,5 +75,4 @@ The assignment you have to pass is asking for a code generator using an IDL pars
 An IDL parser example is now provided and uses plain texts which are filled via String.format(format, args);.
 
 ## Philosopher Problem
-If you choose the Dining Philosophers problem as your project, the needed examples can be found here: [[Philosopher]]
-[[Philosopher]]
+If you choose the Dining Philosophers problem as your project, the needed examples can be found here: [[Philosophers]]
