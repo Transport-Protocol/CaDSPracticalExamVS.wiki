@@ -73,3 +73,7 @@ gui.stopGUIRefresh();
 ## IDL Parser
 The assignment you have to pass is asking for a code generator using an IDL parser.
 An IDL parser example is now provided and uses plain texts which are filled via String.format(format, args);.
+
+## Philosopher Problem
+If you choose the Dining Philosophers problem as your project, the needed examples can be found here: [[Philosopher]]
+[[Philosopher]]
