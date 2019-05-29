@@ -2,7 +2,7 @@
 
 ## Philosophers problem interface
 
-The goal of the philosophers problem is to synchronise some kind of resource that hat to be shared between them.
+The goal of the philosophers problem is to synchronise some kind of resource that had to be shared between them.
 Philosophers in the chosen example are graphically limited to four.
 Like it is shown in the following ***Overview***.
 ![jpg](resources/CaDSRoboticArmPositionScheme.jpg "Overview")
