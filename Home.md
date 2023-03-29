@@ -76,4 +76,3 @@ An IDL parser example is now provided and uses plain texts which are filled via 
 
 ## Philosopher Problem
 If you choose the Dining Philosophers problem as your project, the needed examples can be found here: [[Philosophers]]
-llkkk
